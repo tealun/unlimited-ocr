@@ -1,8 +1,8 @@
-<div align="center">
-
-<img src="assets/logo.png" width="40%" alt="Baidu Inc." />
-
-</div>
+<p align="center">
+  <a href="https://github.com/baidu/Unlimited-SVG"><img src="assets/logo.png" width="34%" align="middle" alt="Baidu | ERNIE" /></a>
+  &emsp;
+  <a href="https://unlimited-svg.github.io/#case-gallery"><img src="assets/unlimited-logo.jpg" width="13%" align="middle" alt="Unlimited SVG" /></a>
+</p>
 
 <hr>
 
@@ -37,20 +37,16 @@
 </div>
 
 
-<div align="center">
 
-<img src="assets/unlimited-logo.jpg" width="360" alt="unlimited-logo" />
-
-</div>
 
 <h3 align="center">Welcome the Era of One-shot Long-horizon Parsing.</h3>
 
 
 ## Release
 - [2026/12/01] 🚀 We present [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG/), a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.
-- [2026/11/16] **Unlimited OCR 2** is now officially available on Baidu AI Cloud, with a web entry at [TextMind](https://console.bce.baidu.com/textmind/application/textParser).
+- [2026/11/16] 🤝 **Unlimited OCR 2** is now officially available on Baidu AI Cloud, with a web entry at [TextMind](https://console.bce.baidu.com/textmind/application/textParser).
 - [2026/11/02] 📄 The paper of **Unlimited OCR 2** is now available on [arXiv](https://arxiv.org/abs/2610.39308).
-- [2026/10/28] Thanks to the [ms-swift community](https://github.com/modelscope/ms-swift) for supporting training of **Unlimited OCR 2**.
+- [2026/10/28] 🤝 Thanks to the [ms-swift community](https://github.com/modelscope/ms-swift) for supporting training of **Unlimited OCR 2**.
 - [2026/10/27] 🤝 Thanks to the [ModelScope community](https://github.com/modelscope) for their support. Our model is now available at [ModelScope](https://modelscope.cn/models/PaddlePaddle/Unlimited-OCR-2).
 - [2026/10/27] 🤝 Thanks to the Baidu Cloud team for their support. Our model is now available on [Baidu Cloud](https://cloud.baidu.com/doc/OCR/s/fmr1p39gb).
 - [2026/10/27] 🤝 Thanks to [AK](https://x.com/_akhaliq) for creating a new demo for us. Try it at [Unlimited-OCR-2](https://huggingface.co/spaces/baidu/Unlimited-OCR-2).
